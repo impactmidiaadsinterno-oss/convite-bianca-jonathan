@@ -520,12 +520,12 @@ h2{
         <h1 class="nomes-linha revela" style="animation-delay:.5s">Bianca <span>e</span> Jonathan</h1>
         <p class="convidam revela" style="animation-delay:.65s">convidam para a cerimônia do seu casamento</p>
 
-        <div class="data-ref revela" style="animation-delay:.8s" aria-label="Sábado, 27 de fevereiro de 2027, das 9h30 às 13h30">
+        <div class="data-ref revela" style="animation-delay:.8s" aria-label="Sábado, 27 de fevereiro de 2027, cerimônia às 9h">
           <div class="mes">Fevereiro</div>
           <div class="linha-data">
             <span class="lado">Sábado</span>
             <span class="dia">27</span>
-            <span class="lado">Às 09:30</span>
+            <span class="lado">Às 09:00</span>
           </div>
           <div class="ano-ref">2027</div>
         </div>
@@ -541,7 +541,7 @@ h2{
       <section aria-labelledby="t-data">
         <h2 id="t-data">Contagem regressiva</h2>
         <div class="horarios">
-          <div><strong>09h30</strong><span>Chegada dos convidados</span></div>
+          <div><strong>09h00</strong><span>Cerimônia</span></div>
           <div><strong>13h30</strong><span>Encerramento</span></div>
         </div>
         <div class="contagem" id="contagem" aria-live="polite">
@@ -551,7 +551,7 @@ h2{
           <div><b id="cd-s">--</b><small>Seg</small></div>
         </div>
         <div class="acoes">
-          <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Casamento%20Bianca%20%26%20Jonathan&amp;dates=20270227T123000Z/20270227T163000Z&amp;location=Estr.%20Mun.%20Santo%20Antonio%2C%20270%20-%20Jardim%20Sandra%20II%2C%20Mairipor%C3%A3%20-%20SP%2C%2007631-315&amp;details=Chegada%20dos%20convidados%20%C3%A0s%209h30.%20Encerramento%20%C3%A0s%2013h30.">Salvar na agenda</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Casamento%20Bianca%20%26%20Jonathan&amp;dates=20270227T120000Z/20270227T163000Z&amp;location=Estr.%20Mun.%20Santo%20Antonio%2C%20270%20-%20Jardim%20Sandra%20II%2C%20Mairipor%C3%A3%20-%20SP%2C%2007631-315&amp;details=Cerim%C3%B4nia%20%C3%A0s%209h.%20Encerramento%20%C3%A0s%2013h30.">Salvar na agenda</a>
         </div>
       </section>
 
@@ -741,7 +741,7 @@ h2{
   });
 
   /* ---------- contagem regressiva ---------- */
-  var alvo = new Date("2027-02-27T09:30:00-03:00").getTime();
+  var alvo = new Date("2027-02-27T09:00:00-03:00").getTime();
   function pad(n){return String(n).padStart(2,"0")}
   function tick(){
     var d = Math.max(0, alvo - Date.now());
